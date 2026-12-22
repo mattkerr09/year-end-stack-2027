@@ -72,7 +72,7 @@ $149.63/yr) for automated video.
 | [QuillBot](https://quillbot.com/) | Paraphrasing & grammar | 40% off Premium (BFCM sale) | Not stated | 2026-12-06 |
 | [TypingMind](https://www.typingmind.com/) | One UI for ChatGPT / Claude / Gemini with your own API keys | 60% off Lifetime Premium (code BLACKFRIDAY2026) | ~$79 lifetime (was $198) | 2026-12-15 |
 | [Compresto](https://compresto.app/) | Video / image / PDF compression (Mac) | 40% off (code BFCM26) | Personal lifetime $29.40 (was $49) | Not stated |
-| [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Restores, denoises and upscales old video up to 4K on a Mac or Windows PC, offline, with a timeline editor | 50% off, only $9.50 until December 24, with code HOLIDAY | $29 once, free version available | 2026-12-24 |
+| [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Restores, denoises and upscales old video up to 4K on a Mac or Windows PC, offline, with a timeline editor | 50% off, only $9.50 until December 24, with code HOLIDAY | $19 once, free version available | 2026-12-24 |
 
 ## Run the Business
 
