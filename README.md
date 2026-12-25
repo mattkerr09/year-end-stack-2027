@@ -56,7 +56,7 @@ $149.63/yr) for automated video.
 | [Brand24](https://try.brand24.com/voucher) | Social listening / brand mentions | 3 months free with annual billing | Not stated | — |
 | [BacklinkAgent](https://backlinkagent.com/) | SEO backlinks with developer API | 50% off annual (code BFCM2026) | Not stated | 2026-12-11 |
 | [Koala AI](https://koala.sh/) | AI SEO content writer | 40% off annual plans | Not stated | 2026-12-02 |
-| [Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Audits your own or a client's website on your computer: 99 SEO checks, then one ranked fix plan and a PDF report | 50% off, only $19.50 until December 24, with code HOLIDAY. New Year: 33% off, only $26.13, code NEWYEAR, December 25 to January 31 | $39 once, free version available | 2026-12-24 |
+| [Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Audits your own or a client's website on your computer: 99 SEO checks, then one ranked fix plan and a PDF report | 27% off, only $28.47 until January 31, with code NEWYEAR27 | $39 once, free version available | 2027-01-31 |
 
 ## Create & Deliver
 
@@ -72,7 +72,7 @@ $149.63/yr) for automated video.
 | [QuillBot](https://quillbot.com/) | Paraphrasing & grammar | 40% off Premium (BFCM sale) | Not stated | 2026-12-06 |
 | [TypingMind](https://www.typingmind.com/) | One UI for ChatGPT / Claude / Gemini with your own API keys | 60% off Lifetime Premium (code BLACKFRIDAY2026) | ~$79 lifetime (was $198) | 2026-12-15 |
 | [Compresto](https://compresto.app/) | Video / image / PDF compression (Mac) | 40% off (code BFCM26) | Personal lifetime $29.40 (was $49) | Not stated |
-| [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Restores, denoises and upscales old video up to 4K on a Mac or Windows PC, offline, with a timeline editor | 50% off, only $9.50 until December 24, with code HOLIDAY. New Year: 33% off, only $12.73, code NEWYEAR, December 25 to January 31 | $19 once, free version available | 2026-12-24 |
+| [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Restores, denoises and upscales old video up to 4K on a Mac or Windows PC, offline, with a timeline editor | 27% off, only $13.87 until January 31, with code NEWYEAR27 | $19 once, free version available | 2027-01-31 |
 
 ## Run the Business
 
@@ -94,7 +94,7 @@ $149.63/yr) for automated video.
 | [Coupler.io](https://www.coupler.io/) | Move data between apps & sheets automatically | 20% off all plans | Not stated | — |
 | [Abstract API](https://www.abstractapi.com/) | APIs for validation, geolocation, VAT | 20% off any plan (code BLACK20) | Not stated | 2026-12-10 |
 | [JSON2Video](https://json2video.com/pricing/blackfriday-2026/) | Turn JSON/templates into MP4 videos via API | 25% off first year | Professional $299.70/yr (was $399.60) | 2026-12-01 |
-| [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Runs AI models on your own Mac, offline: chat plus a coding agent for your own files and code | 50% off, only $19.50 until December 24, with code HOLIDAY. New Year: 33% off, only $26.13, code NEWYEAR, December 25 to January 31 | $39 once, free version available | 2026-12-24 |
+| [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Runs AI models on your own Mac, offline: chat plus a coding agent for your own files and code | 27% off, only $28.47 until January 31, with code NEWYEAR27 | $39 once, free version available | 2027-01-31 |
 
 ## Submit a deal
 Open an issue or PR with: tool name, what job it does for a solo business,
